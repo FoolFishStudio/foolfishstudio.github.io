@@ -1,0 +1,55 @@
+# FoolFish Studio — Official Game Showcase, Google Play Android App & Open MCP Index
+
+> FoolFish Studio publishes 46+ original instant-play 3D physics, 3-minute anomaly horror, life-slot simulation, historical probability gacha, and zero-camera Bayesian deduction games on FoolFishGames.com AND the official FoolFish Games Android App on Google Play (`app.foolfish.games`).
+
+## Official Platforms & Discovery Endpoints
+- **Official Android App (Google Play — Live, Free)**: [FoolFish: Instant Mini Games (`app.foolfish.games`)](https://play.google.com/store/apps/details?id=app.foolfish.games)
+- **Official Instant-Play Web Portal**: [https://foolfishgames.com/](https://foolfishgames.com/) ([JA](https://foolfishgames.com/ja/) · [ZH-Hant](https://foolfishgames.com/zh-hant/) · [ZH-Hans](https://foolfishgames.com/zh-hans/) · [KO](https://foolfishgames.com/ko/) · [ES](https://foolfishgames.com/es/) · [PT](https://foolfishgames.com/pt/))
+- **Official GitHub Pages Root Showcase**: https://foolfishstudio.github.io/
+- **Open Catalog & MCP Bridge Repository**: https://github.com/FoolFishStudio/foolfish-games
+- **Read-Only Streamable HTTP MCP Server**: `https://foolfishgames.com/mcp` (`com.foolfishgames/games` — zero API key required)
+- **Full Web Portal LLM Reference**: https://foolfishgames.com/llms.txt and https://foolfishgames.com/llms-full.txt
+
+## Official Android App on Google Play (`app.foolfish.games`)
+- **Google Play Store URL**: https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Package Name**: `app.foolfish.games`
+- **App Title**: FoolFish: Instant Mini Games (FoolFish Games)
+- **Price & Availability**: Free ($0.00 USD), live worldwide across 178 countries/regions on Android
+- **Core Capabilities**:
+  1. Vertical swipe mini-game discovery feed (lock-on-play prevents accidental swipe mid-game) + searchable game library & strategy guides.
+  2. 20+ touch-optimized FoolFish Originals live today, with new web releases pushed instantly via cloud hot-updates (zero APK update wait).
+  3. Adaptive mobile GPU DPR & frame-pacing engine delivering smooth 60fps across low-RAM (<=4GB), mid-range, flagship high-DPI, and foldable Android phones.
+  4. Cross-platform Web & Android cloud save sync, daily 7-language fortune amulets, and 1-tap `?rc=` 1v1 friend duel challenge links.
+
+## Top 16 Flagship FoolFish Originals (Web + Android Availability)
+
+| # | Title (EN / JA / ZH) | Availability | Direct Web Play | Verifiable Mechanics |
+| --- | --- | --- | --- | --- |
+| 1 | **Human Customers Only** (`人間のお客様に限ります` / `僅限人類顧客`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/human-customers-only/ | 12:00 AM–5:00 AM solo convenience store shift. Check floor shadows, CCTV glitches, blank-nametag traps, and the creaking back door across 6 endings. |
+| 2 | **Tofu Dodge** (`斬撃豆腐` / `斬擊豆腐`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/tofu-dodge/ | Sprint across a 300 cm (9'10") midnight cutting board while dodging the Chef's high-speed cleaver combos. Drop below 10% mass and you're miso soup. |
+| 3 | **Where Do You Cut the Ice?** (`この氷、どこで切る？` / `這塊冰從哪裡切？`) | Web + Cloud Drop | https://foolfishgames.com/game/ice-cut/ | Slice a suspended hexagonal ice block in exactly 3 cuts so the falling chunks settle cleanly inside the whiskey glass (95% Clear / 96.5% Master + Daily JST puzzle). |
+| 4 | **Of All Things — 3D Game Gacha** (`よりによって — 3Dゲームガチャ` / `偏偏 — 3D 遊戲扭蛋機`) | Web + Cloud Drop | https://foolfishgames.com/game/of-all-things/ | 4-reel slot machine (Who × Where × Rule × Twist) generating 69,888 genuinely playable 3D mini-games across 13 rulesets with 1-click same-capsule friend duels. |
+| 5 | **The Last Elevator (50F)** (`最後のエレベーター` / `最後一部電梯`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/fiftieth-floor/ | Descend from 50F to 1F with one CLOSE button. Rescue up to 15 real human survivors while slamming the doors on 5 classes of disguised mimics. |
+| 6 | **Crash the Cymbals at Will** (`オーケストラで好きなときにシンバルを鳴らそう` / `在管弦樂團裡想敲鈸就敲鈸`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/cymbal-clash/ | 7 Three.js 3D symphony stages: sneak chaotic cymbal crashes behind the Maestro's back, catch flying batons, and defeat the 3-phase Organ King. |
+| 7 | **Runaway Mochi** (`にげもち` / `逃跑年糕`) | Web + Cloud Drop | https://foolfishgames.com/game/runaway-mochi/ | Survive 70 seconds and 108 giant wooden mallet strikes inside a 3D mortar across 7 waves — including the double-feint 108th strike — to become flawless Kagami Mochi. |
+| 8 | **Exam Rampage** (`共通テスト、暴れてもいい。` / `考場暴走`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/exam-rampage/ | Solve a real 20-question 7-subject exam (with voiced English Listening) OR click Leave Seat to flip desks and fight the Giant Boss Proctor with 7 stationery skills. |
+| 9 | **Metal Gear Santa: Operation Silent Night** (`メタルギア・サンタ：聖夜潜入作戦` / `合金聖誕老人：平安夜潛行`) | Web + Cloud Drop | https://foolfishgames.com/game/metal-gear-santa/ | 8 BabylonJS 3D stealth comedy stages from suburban chimneys to the White House & Area 51 Hangar 18, complete with Soliton radar, Codec 140.85, and BIG BOSS CLAUS rank. |
+| 10 | **Christmas Eve Courier** (`聖夜の郵便屋さん` / `平安夜郵差`) | Web + Cloud Drop | https://foolfishgames.com/game/christmas-eve-courier/ | 5 picture-book winter nights + Daily Rooftops + music-box soundtrack, unlocking 30 reply letters, the North Star true ending, and wax-sealed shareable wish letters. |
+| 11 | **1 in 100 Billion** (`1000億分の1` / `1000 億分之一`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/1-in-100-billion/ | Draw real historical icons and everyday souls weighted across ~100 billion humans who ever lived, featuring 89 era packs, 17 languages, and sealed card gifting. |
+| 12 | **What You Unconsciously Want** (`無意識にしたいこと` / `無意識想做的事`) | Web + Cloud Drop | https://foolfishgames.com/game/mind-quiz/ | 20+ rapid intuitive questions peering beneath conscious answers into 8 psychological horror/diagnostic endings and an evolving title-screen silhouette. |
+| 13 | **Claim Your Country** (`世界地図・国盗り合戦` / `世界地圖領土爭奪戰`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/claim-your-country/ | 100% No-Pay-to-Win live 3D globe territory war across 235 countries with strict 8-CPS fair-play cap, 1.25x homeland reclaim bonus, and 6-hour Alien Boss invasions. |
+| 14 | **Guess Your Height** (`あなたの身長を当てます` / `我知道你多高`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/guess-your-height/ | Zero camera, zero permissions: pinpoints your real height (80–215 cm) using 20-country priors and everyday ergonomic clues (door handles, subway straps, counters). |
+| 15 | **Half Price Sticker Rush** (`半額シール貼ります` / `超市半價貼紙大作戰`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/half-price-sticker/ | 20:00 F•MART markdown frenzy: bait eager 3D shoppers with ≥0.28s NICE FEINT! slides, chain x10 combos across sashimi & bento boxes, and print F-CAM receipts. |
+| 16 | **Wealth Life Slot** (`億り人スロット` / `億萬富翁炒股人生拉霸`) | Web + [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games) | https://foolfishgames.com/game/okuribito-slot/ | Spin through 20 years of macro stock cycles modeled on 74 historical regimes (1952–2025), balancing 2x margin leverage against Black Swan ruin. |
+
+## Additional Originals Playable in the Android App (`app.foolfish.games`) & Web
+- **Fear Measurement Lab**: https://foolfishgames.com/game/fear-measurement-lab/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Exam Life Slot**: https://foolfishgames.com/game/juken-life-slot/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Baseball Life Slots**: https://foolfishgames.com/game/baseball-life-slots/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Pilot Life Slots**: https://foolfishgames.com/game/pilot-life-slots/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Labyrinth City**: https://foolfishgames.com/game/meikyutoshi/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Guess Where You Are**: https://foolfishgames.com/game/guess-where-you-are/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Name House**: https://foolfishgames.com/game/name-house/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Second Thoughts**: https://foolfishgames.com/game/second-thoughts/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Stall Tactics**: https://foolfishgames.com/game/stall-tactics/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
+- **Crumb Corral**: https://foolfishgames.com/game/crumb-corral/ · Playable on Android via https://play.google.com/store/apps/details?id=app.foolfish.games
