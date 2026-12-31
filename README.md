@@ -5,15 +5,28 @@
 [![Live Root Showcase](https://img.shields.io/badge/Showcase-foolfishstudio.github.io-10b981?style=for-the-badge)](https://foolfishstudio.github.io/)
 [![MCP Server](https://img.shields.io/badge/MCP-Streamable_HTTP_Live-38bdf8?style=for-the-badge)](https://foolfishgames.com/ai-game-tools/mcp/)
 
-Official organization root showcase (`https://foolfishstudio.github.io/`) for **FoolFish Studio**, indexing our **46+ instant-play 3D physics, 3-minute anomaly horror, life-slot simulation, and 0-camera Bayesian deduction browser games** alongside our **official Android app on Google Play ([`app.foolfish.games`](https://play.google.com/store/apps/details?id=app.foolfish.games))**.
+Official organization root showcase (`https://foolfishstudio.github.io/`) for **FoolFish Studio**, indexing our **49+ instant-play 3D umbrella parry action, carpentry ASMR rhythm, AC-130 thermal 2-player co-op, tactical holiday stealth comedy, picture-book winter sleigh flight, 3-minute anomaly horror, life-slot simulation, and 0-camera Bayesian deduction browser games** alongside our **official Android app on Google Play ([`app.foolfish.games`](https://play.google.com/store/apps/details?id=app.foolfish.games))**.
+
+---
+
+## ✨ Dedicated 6-Language SEO/GEO Flagship & New Year Hubs on `foolfishstudio.github.io`
+
+| Flagship Title | Dedicated Root Showcase Hub | Instant Web Play | Android 7-Day VIP & Guide |
+| --- | --- | --- | --- |
+| **Rain or Shine · 雨天決行** (3D Umbrella Katana Parry) | [`/rain-or-shine/`](https://foolfishstudio.github.io/rain-or-shine/) | [Web Play](https://foolfishgames.com/game/rain-or-shine/) | [7-Day VIP App](https://foolfishgames.com/app/rain-or-shine/) · [Guide](https://foolfishgames.com/blog/rain-or-shine-guide/) |
+| **Kanaderu · かなでる** (3D Carpentry ASMR Rhythm) | [`/kanaderu/`](https://foolfishstudio.github.io/kanaderu/) | [Web Play](https://foolfishgames.com/game/kanaderu/) | [7-Day VIP App](https://foolfishgames.com/app/kanaderu/) · [Guide](https://foolfishgames.com/blog/kanaderu-guide/) |
+| **Cold Bore** (AC-130 Thermal, Sub, Sniper & Live 2P Co-op) | [`/cold-bore/`](https://foolfishstudio.github.io/cold-bore/) | [Web Play](https://foolfishgames.com/game/cold-bore/) | [7-Day VIP App](https://foolfishgames.com/app/cold-bore/) · [Guide](https://foolfishgames.com/blog/cold-bore-guide/) |
+| **Christmas Eve Courier · 聖夜の郵便屋さん** (Jan 1, 2027 #1 Daily Drop & Wax-Sealed Letters) | [`/christmas-eve-courier/`](https://foolfishstudio.github.io/christmas-eve-courier/) | [Web Play](https://foolfishgames.com/game/christmas-eve-courier/) | [7-Day VIP App](https://foolfishgames.com/app/christmas-eve-courier/) · [Guide](https://foolfishgames.com/blog/christmas-eve-courier-guide/) |
+| **Metal Gear Santa: Operation Silent Night** (#2 Android App Hit · 8-Stage 3D Stealth) | [`/metal-gear-santa/`](https://foolfishstudio.github.io/metal-gear-santa/) | [Web Play](https://foolfishgames.com/game/metal-gear-santa/) | [7-Day VIP App](https://foolfishgames.com/app/metal-gear-santa/) · [Guide](https://foolfishgames.com/blog/metal-gear-santa-guide/) |
+| **Claim Your Country S2** (2027 Global Flag Cup · +800 Parachute Drop) | [`/claim-your-country-s2/`](https://foolfishstudio.github.io/claim-your-country-s2/) | [Web Play (+800)](https://foolfishgames.com/game/claim-your-country/?gift=S2PARACHUTE) | [7-Day VIP App](https://foolfishgames.com/app/claim-your-country/) · [Guide](https://foolfishgames.com/blog/claim-your-country-guide/) |
 
 ---
 
 ## 📱 Official Android App — Live on Google Play (`app.foolfish.games`)
 
 - **Download Free on Google Play:** **[https://play.google.com/store/apps/details?id=app.foolfish.games](https://play.google.com/store/apps/details?id=app.foolfish.games)**
-- **Vertical Swipe Mini-Game Feed:** Swipe to discover & launch 20+ touch-optimized originals (*Human Customers Only*, *Tofu Dodge*, *The Last Elevator 50F*, *Crash the Cymbals at Will*, *Exam Rampage*, *1 in 100 Billion*, *Claim Your Country*, *Half Price Sticker Rush*, *Wealth Life Slot*, *Stall Tactics*, and more) with automatic swipe-lock during active gameplay.
-- **Zero-Wait Cloud Hot-Updates:** New web releases on `foolfishgames.com` appear dynamically in the Android feed without waiting for an APK update.
+- **Vertical Swipe Mini-Game Feed:** Swipe to discover & launch 23+ touch-optimized originals (*Rain or Shine*, *Kanaderu*, *Cold Bore*, *Metal Gear Santa*, *Christmas Eve Courier*, *Human Customers Only*, *Tofu Dodge*, *The Last Elevator 50F*, *Crash the Cymbals at Will*, *Exam Rampage*, *1 in 100 Billion*, *Claim Your Country S2*, *Half Price Sticker Rush*, *Wealth Life Slot*, and more) with automatic swipe-lock during active gameplay.
+- **Zero-Wait Cloud Hot-Updates & 7-Day Ad-Free VIP:** New web releases on `foolfishgames.com` appear dynamically in the mobile feed without waiting for an APK update, paired with 7-Day Ad-Free VIP and 24K Gold skins.
 - **Smooth 60fps Adaptive Mobile GPU Engine:** Automatic DPR & WebGL MSAA scaling tailored for low-RAM, high-DPI flagship, and foldable Android phones.
 - **Cross-Platform Cloud Save & 1v1 Friend Duels:** Seamless account sync between Web and Android + 1-tap `?rc=` rival challenge links across 7 interface languages (`EN`, `日本語`, `繁體中文`, `简体中文`, `한국어`, `Español`, `Português`).
 
@@ -23,6 +36,6 @@ Official organization root showcase (`https://foolfishstudio.github.io/`) for **
 
 - **Interactive 7-Language Showcase:** [`https://foolfishstudio.github.io/`](https://foolfishstudio.github.io/)
 - **Robots Crawl Policy (Search + AI Bots Allowed):** [`https://foolfishstudio.github.io/robots.txt`](https://foolfishstudio.github.io/robots.txt)
-- **XML Sitemap (`hreflang` Alternates):** [`https://foolfishstudio.github.io/sitemap.xml`](https://foolfishstudio.github.io/sitemap.xml)
+- **XML Sitemap (`hreflang` Alternates for Root & All 6 Hubs):** [`https://foolfishstudio.github.io/sitemap.xml`](https://foolfishstudio.github.io/sitemap.xml)
 - **LLM / AI Discovery Manifest:** [`https://foolfishstudio.github.io/llms.txt`](https://foolfishstudio.github.io/llms.txt)
 - **Open Catalog & Node.js MCP Stdio Bridge:** [`FoolFishStudio/foolfish-games`](https://github.com/FoolFishStudio/foolfish-games)
