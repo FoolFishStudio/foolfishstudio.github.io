@@ -155,4 +155,32 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://foolfishstudio.github.io/down-the-wall/?lang=es" />
     <xhtml:link rel="alternate" hreflang="pt" href="https://foolfishstudio.github.io/down-the-wall/?lang=pt" />
   </url>
+  <url>
+    <loc>https://foolfishstudio.github.io/joya-randa/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foolfishstudio.github.io/joya-randa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foolfishstudio.github.io/joya-randa/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://foolfishstudio.github.io/joya-randa/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://foolfishstudio.github.io/joya-randa/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://foolfishstudio.github.io/joya-randa/?lang=zh-hant" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://foolfishstudio.github.io/joya-randa/?lang=zh-hans" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://foolfishstudio.github.io/joya-randa/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://foolfishstudio.github.io/joya-randa/?lang=pt" />
+  </url>
+  <url>
+    <loc>https://foolfishstudio.github.io/la-clusaz/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://foolfishstudio.github.io/la-clusaz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://foolfishstudio.github.io/la-clusaz/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://foolfishstudio.github.io/la-clusaz/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://foolfishstudio.github.io/la-clusaz/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://foolfishstudio.github.io/la-clusaz/?lang=zh-hant" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://foolfishstudio.github.io/la-clusaz/?lang=zh-hans" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://foolfishstudio.github.io/la-clusaz/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://foolfishstudio.github.io/la-clusaz/?lang=pt" />
+  </url>
 </urlset>
