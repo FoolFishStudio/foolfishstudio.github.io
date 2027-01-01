@@ -48,4 +48,3 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://foolfishstudio.github.io/sitemap.xml
-Sitemap: https://foolfishstudio.github.io/foolfish-games/sitemap.xml

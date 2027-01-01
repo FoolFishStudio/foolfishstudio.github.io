@@ -22,6 +22,21 @@ Official organization root showcase (`https://foolfishstudio.github.io/`) for **
 
 ---
 
+<!-- RECENT-RELEASES-START -->
+## 🆕 Recent Releases — Developer Technical Spec Cards (2027-01-01)
+
+| Release Title | Developer Technical Spec Card | Official Web Play & Resources |
+| --- | --- | --- |
+| **Joya Randa: 108 Bell Beatdown · 除夜乱打** — 15.00s 3D martial-arts monk 108-strike challenge on an 18-ton (39,680 lb) Bonsho temple bell | [`/joya-randa/`](https://foolfishstudio.github.io/joya-randa/) | [Play on Web](https://foolfishgames.com/game/joya-randa/) · [Guide](https://foolfishgames.com/blog/joya-randa-guide/) · [App](https://foolfishgames.com/app/joya-randa/) |
+| **La Clusaz 3D Alpine Snowboard** — WebGPU French Alps open-mountain snowboarding: 2,616 m / 8,581 ft summit, 1,815 m / 5,956 ft vertical relief, 170 piste segments / 93 named runs, 53 lifts, 21 peaks | [`/la-clusaz/`](https://foolfishstudio.github.io/la-clusaz/) | [Play on Web](https://foolfishgames.com/game/la-clusaz/) · [Guide](https://foolfishgames.com/blog/la-clusaz-guide/) · [App](https://foolfishgames.com/app/la-clusaz/) |
+| **Woodcock Crossing · ヤマシギ横断** — 3D rhythmic American woodcock seasonal road-crossing diorama with 23 roadside encounters | [`/woodcock-crossing/`](https://foolfishstudio.github.io/woodcock-crossing/) | [Play on Web](https://foolfishgames.com/game/woodcock-crossing/) · [Guide](https://foolfishgames.com/blog/woodcock-crossing-guide/) · [App](https://foolfishgames.com/app/woodcock-crossing/) |
+| **Volta per Barcelona** — 3D open-world Barcelona Bicing bike, live Metro, pigeon flight & 30-rider WebSocket multiplayer across 127 landmarks | [`/volta-barcelona/`](https://foolfishstudio.github.io/volta-barcelona/) | [Play on Web](https://foolfishgames.com/game/volta-barcelona/) · [Guide](https://foolfishgames.com/blog/volta-barcelona-guide/) · [App](https://foolfishgames.com/app/volta-barcelona/) |
+| **Animal Realty · 동물 복덕방** — Forensic lease-vs-registry deed inspection puzzle across 1,024 localized clauses in 8 languages | [`/animal-realty/`](https://foolfishstudio.github.io/animal-realty/) | [Play on Web](https://foolfishgames.com/game/animal-realty/) · [Guide](https://foolfishgames.com/blog/animal-realty-guide/) · [App](https://foolfishgames.com/app/animal-realty/) |
+| **Down the Wall** — 1.7 km sunrise Great Wall of China 3D mountain-bike downhill time-trial speedrun (sub-95.00s Gold target) | [`/down-the-wall/`](https://foolfishstudio.github.io/down-the-wall/) | [Play on Web](https://foolfishgames.com/game/down-the-wall/) · [Guide](https://foolfishgames.com/blog/down-the-wall-guide/) · [App](https://foolfishgames.com/app/down-the-wall/) |
+<!-- RECENT-RELEASES-END -->
+
+---
+
 ## 📱 Official Android App — Live on Google Play (`app.foolfish.games`)
 
 - **Download Free on Google Play:** **[https://play.google.com/store/apps/details?id=app.foolfish.games](https://play.google.com/store/apps/details?id=app.foolfish.games)**
@@ -36,6 +51,6 @@ Official organization root showcase (`https://foolfishstudio.github.io/`) for **
 
 - **Interactive 7-Language Showcase:** [`https://foolfishstudio.github.io/`](https://foolfishstudio.github.io/)
 - **Robots Crawl Policy (Search + AI Bots Allowed):** [`https://foolfishstudio.github.io/robots.txt`](https://foolfishstudio.github.io/robots.txt)
-- **XML Sitemap (`hreflang` Alternates for Root & All 6 Hubs):** [`https://foolfishstudio.github.io/sitemap.xml`](https://foolfishstudio.github.io/sitemap.xml)
+- **XML Sitemap (Canonical Root & Developer Spec Index):** [`https://foolfishstudio.github.io/sitemap.xml`](https://foolfishstudio.github.io/sitemap.xml)
 - **LLM / AI Discovery Manifest:** [`https://foolfishstudio.github.io/llms.txt`](https://foolfishstudio.github.io/llms.txt)
 - **Open Catalog & Node.js MCP Stdio Bridge:** [`FoolFishStudio/foolfish-games`](https://github.com/FoolFishStudio/foolfish-games)
